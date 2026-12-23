@@ -1,0 +1,544 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CipherLab | Information Security</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+   
+<header>
+    <h1>CipherLab</h1>
+    <p>Interactive Information Security Learning Platform</p>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#ciphers">Cipher Library</a>
+        <a href="#lab">Encryption Lab</a>
+        <a href="#security">Security Analysis</a>
+        <a href="#quiz">Knowledge Quiz</a>
+        <a href="#about">About</a>
+    </nav>
+</header>
+
+
+    <main id="home">
+        <h2>Welcome to CipherLab</h2>
+
+        <p>
+            Explore encryption and decryption techniques
+            through practical experiments.
+        </p>
+        <p class="student-info">
+    Developed by Muhammad Usman |
+    Roll No: 25021598-117
+</p>
+
+        <button>Explore Ciphers</button>
+    </main>
+
+<section id="ciphers" class="cipher-section">
+
+    <h2>Explore Our Ciphers</h2>
+
+    <p class="section-intro">
+        Discover four classical encryption techniques
+        and learn how they protect information.
+    </p>
+
+    <div class="cipher-container">
+
+        
+<div class="cipher-card">
+    <h3>Caesar Cipher</h3>
+
+    <p>Learn how to hide a message by shifting each letter forward in the alphabet.</p>
+
+    <details>
+        <summary>Learn More</summary>
+
+        <p><strong>What is it?</strong></p>
+        <p>Caesar Cipher is a simple encryption method in which each letter is replaced by another letter a fixed number of positions ahead in the alphabet.</p>
+
+        <p><strong>How does it work?</strong></p>
+        <p>It shifts letters using a number called the key. The same key is used to reverse the process and read the original message.</p>
+
+        <p><strong>Example:</strong></p>
+        <p>Message: HELLO</p>
+        <p>Key: 3</p>
+        <p>Encrypted: KHOOR</p>
+
+        <p><strong>Where is it used?</strong></p>
+        <p>It is mainly used for learning basic encryption concepts and understanding historical secret messages.</p>
+
+        <p><strong>Is it secure today?</strong></p>
+        <p>No. It is easy to break because it has very few possible keys.</p>
+    </details>
+</div>
+
+
+       
+<div class="cipher-card">
+    <h3>Playfair Cipher</h3>
+
+    <p>Learn how to encrypt messages by working with pairs of letters using a 5×5 letter grid.</p>
+
+    <details>
+        <summary>Learn More</summary>
+
+        <p><strong>What is it?</strong></p>
+        <p>Playfair Cipher is an encryption method that changes pairs of letters instead of encrypting each letter separately.</p>
+
+        <p><strong>How does it work?</strong></p>
+        <p>It uses a 5×5 grid of letters created from a secret keyword. The message is divided into pairs, and each pair is encrypted using the positions of its letters in the grid.</p>
+
+        <p><strong>Example:</strong></p>
+        <p>Key: MONARCHY</p>
+        <p>Message: HELLO</p>
+        <p>The message is prepared into pairs and then encrypted using the grid.</p>
+
+        <p><strong>Where is it used?</strong></p>
+        <p>It is mainly studied to understand historical encryption and classical cryptography.</p>
+
+        <p><strong>Is it secure today?</strong></p>
+        <p>No. Modern computers and cryptanalysis techniques can break it.</p>
+    </details>
+</div>
+
+
+       
+<div class="cipher-card">
+    <h3>Hill Cipher</h3>
+
+    <p>Learn how to encrypt groups of letters using simple matrix mathematics.</p>
+
+    <details>
+        <summary>Learn More</summary>
+
+        <p><strong>What is it?</strong></p>
+        <p>Hill Cipher is an encryption method that uses mathematical matrices to change groups of letters into encrypted letters.</p>
+
+        <p><strong>How does it work?</strong></p>
+        <p>It converts letters into numbers, arranges them into groups, and uses a key matrix to encrypt them through matrix multiplication.</p>
+
+        <p><strong>Example:</strong></p>
+        <p>Message: ACT</p>
+        <p>Key Matrix: 3×3</p>
+        <p>Encrypted Message: POH</p>
+
+        <p><strong>Where is it used?</strong></p>
+        <p>It is mainly used for learning matrix-based encryption and understanding classical cryptography.</p>
+
+        <p><strong>Is it secure today?</strong></p>
+        <p>No. The classical Hill Cipher is vulnerable to known-plaintext attacks and is not suitable for protecting modern sensitive information.</p>
+    </details>
+</div>
+
+
+       <div class="cipher-card">
+    <h3>Rail Fence Cipher</h3>
+
+    <p>Learn how to hide a message by arranging its letters in a zigzag pattern.</p>
+
+    <details>
+        <summary>Learn More</summary>
+
+        <p><strong>What is it?</strong></p>
+        <p>Rail Fence Cipher is an encryption method that rearranges the positions of letters instead of changing the letters themselves.</p>
+
+        <p><strong>How does it work?</strong></p>
+        <p>It writes the message in a zigzag pattern across a number of rows (rails). Then, it reads the letters row by row to create the encrypted message.</p>
+
+        <p><strong>Example:</strong></p>
+        <p>Message: HELLOWORLD</p>
+        <p>Key: 3 rails</p>
+        <p>Encrypted Message: HOLELWDLO</p>
+
+        <p><strong>Where is it used?</strong></p>
+        <p>It is mainly used for learning classical encryption and understanding how rearranging letters can hide a message.</p>
+
+        <p><strong>Is it secure today?</strong></p>
+        <p>No. It is not secure because its zigzag pattern can be discovered and the original message can be recovered.</p>
+    </details>
+</div>
+       <div class="cipher-card">
+    <h3>XOR Cipher</h3>
+
+    <p>Learn how to encrypt a message using the XOR logical operation on binary data.</p>
+
+    <details>
+        <summary>Learn More</summary>
+
+        <p><strong>What is it?</strong></p>
+        <p>XOR Cipher is an encryption method that uses the XOR (Exclusive OR) logical operation to combine message data with a key.</p>
+
+        <p><strong>How does it work?</strong></p>
+        <p>It converts message data and the key into binary form, then applies the XOR operation to produce encrypted data. Applying XOR again with the same key recovers the original data.</p>
+
+        <p><strong>Example:</strong></p>
+        <p>Message: HELLO</p>
+        <p>Key: KEY</p>
+        <p>The key is repeated to match the message length, and XOR is applied to produce the encrypted result.</p>
+
+        <p><strong>Where is it used?</strong></p>
+        <p>XOR is used in computer operations, basic encryption concepts, and as a building block in many cryptographic systems.</p>
+
+        <p><strong>Is it secure today?</strong></p>
+        <p>Simple repeating-key XOR is not secure because patterns in the message can help attackers discover the key.</p>
+    </details>
+</div>
+
+<div class="cipher-card">
+    <h3>Vernam Cipher</h3>
+
+    <p>Learn how to encrypt a message by combining it with a secret key using the XOR operation.</p>
+
+    <details>
+        <summary>Learn More</summary>
+
+        <p><strong>What is it?</strong></p>
+        <p>Vernam Cipher is an encryption method that combines a message with a secret key to create encrypted data.</p>
+
+        <p><strong>How does it work?</strong></p>
+        <p>It converts the message and key into binary data, then applies the XOR operation. Applying XOR again with the same key recovers the original message.</p>
+
+        <p><strong>Example:</strong></p>
+        <p>Message: HELLO</p>
+        <p>Key: XMCKL</p>
+        <p>Encrypted Message: EAgPBwM=</p>
+
+        <p><strong>Where is it used?</strong></p>
+        <p>It is studied in cryptography to understand key-based encryption. A properly used One-Time Pad is based on the Vernam principle.</p>
+
+        <p><strong>Is it secure today?</strong></p>
+        <p>It can provide perfect security as a One-Time Pad only when the key is truly random, as long as the message, kept secret, and never reused. Reusing a key or using a predictable key makes it insecure.</p>
+    </details>
+</div>
+
+    </div>
+
+</section>
+
+
+    <footer>
+        <p>Information Security Project | 2026</p>
+    </footer>
+
+    
+
+<section id="lab" class="lab-section">
+
+    <h2>Encryption & Decryption Lab</h2>
+
+    <p>Experiment with different encryption techniques.</p>
+
+    <div class="lab-box">
+
+        <label for="cipher-select">Select Cipher</label>
+
+        <select id="cipher-select">
+            <option value="caesar">Caesar Cipher</option>
+            <option value="playfair">Playfair Cipher</option>
+           <option value="hill">Hill Cipher (2×2 / 3×3)</option>
+            <option value="railfence">Rail Fence Cipher</option>
+            <option value="xor">XOR Cipher</option>
+            <option value="vernam">Vernam Cipher</option>
+        </select>
+<div id="hill-controls">
+        <label for="hill-size">Select Hill Matrix Size</label>
+
+<select id="hill-size" onchange="updateHillKeyInputs()">
+    <option value="2">2 × 2 Matrix</option>
+    <option value="3">3 × 3 Matrix</option>
+</select>
+<label for="key-type">Select Key Type</label>
+
+<select id="key-type" onchange="updateHillKeyInputs()">
+    <option value="alphabetic">Alphabetic Key</option>
+    <option value="numeric">Numeric Matrix Key</option>
+</select>
+<div id="numeric-key-container" style="display: none;">
+    <label>Enter Numeric Key Matrix</label>
+    <div id="numeric-key-matrix"></div>
+</div>
+</div>
+
+      <div id="message-group">
+
+    <label for="message">Enter Your Message</label>
+    <textarea id="message" placeholder="Write your message here..."></textarea>
+
+</div>
+
+<div id="key-group">
+
+    <label for="key">Enter Encryption Key</label>
+    <input type="text" id="key" placeholder="Enter your key">
+
+</div>
+
+<div class="lab-buttons">
+    <button onclick="encryptMessage()">Encrypt</button>
+    <button onclick="decryptMessage()">Decrypt</button>
+    <button class="clear-btn" onclick="clearFields()">Clear</button>
+</div>
+
+<label for="result">Result</label>
+<textarea id="result" readonly placeholder="Your result will appear here..."></textarea>
+    </div>
+
+</section>
+<section id="security" class="security-section">
+
+    <h2>Security Analysis</h2>
+
+    <p class="section-intro">
+        Understand the strengths, weaknesses, attacks,
+        countermeasures, and applications of different ciphers.
+    </p>
+
+    <div class="security-container">
+
+        <div class="security-card">
+            <h3>Caesar Cipher</h3>
+
+            <p><strong>Advantages:</strong> Simple and easy to understand.</p>
+
+            <p><strong>Limitations:</strong> Only 25 possible keys.</p>
+
+            <p><strong>Possible Attacks:</strong> Brute-force and frequency analysis.</p>
+
+            <p><strong>Countermeasures:</strong> Use modern encryption methods instead.</p>
+
+            <p><strong>Applications:</strong> Educational purposes and learning basic cryptography.</p>
+        </div>
+        <div class="security-card">
+            <h3>Playfair Cipher</h3>
+
+            <p><strong>Advantages:</strong> Encrypts pairs of letters instead of single letters.</p>
+
+            <p><strong>Limitations:</strong> Uses a fixed 5×5 letter grid and is not suitable for modern security.</p>
+
+            <p><strong>Possible Attacks:</strong> Digraph frequency analysis and known-plaintext attacks.</p>
+
+            <p><strong>Countermeasures:</strong> Use modern encryption algorithms with strong keys.</p>
+
+            <p><strong>Applications:</strong> Historical communication and learning classical cryptography.</p>
+        </div>
+                <div class="security-card">
+            <h3>Hill Cipher</h3>
+
+            <p><strong>Advantages:</strong> Encrypts groups of letters using matrix mathematics.</p>
+
+            <p><strong>Limitations:</strong> Requires an invertible key matrix and is not secure for modern communication.</p>
+
+            <p><strong>Possible Attacks:</strong> Known-plaintext attacks can reveal the key matrix.</p>
+
+            <p><strong>Countermeasures:</strong> Use modern encryption algorithms instead of the classical Hill Cipher.</p>
+
+            <p><strong>Applications:</strong> Learning matrix mathematics and classical cryptography.</p>
+        </div>
+                <div class="security-card">
+            <h3>Rail Fence Cipher</h3>
+
+            <p><strong>Advantages:</strong> Simple method for rearranging message letters.</p>
+
+            <p><strong>Limitations:</strong> Does not change the actual letters of the message.</p>
+
+            <p><strong>Possible Attacks:</strong> Brute-force and pattern analysis.</p>
+
+            <p><strong>Countermeasures:</strong> Use modern encryption methods instead.</p>
+
+            <p><strong>Applications:</strong> Learning transposition techniques and classical cryptography.</p>
+        </div>
+                <div class="security-card">
+            <h3>XOR Cipher</h3>
+
+            <p><strong>Advantages:</strong> Simple, fast, and easy to implement.</p>
+
+            <p><strong>Limitations:</strong> Repeating-key XOR can reveal patterns in encrypted data.</p>
+
+            <p><strong>Possible Attacks:</strong> Known-plaintext and frequency-based analysis.</p>
+
+            <p><strong>Countermeasures:</strong> Use secure modern encryption algorithms and proper key management.</p>
+
+            <p><strong>Applications:</strong> Basic encryption concepts and logical operations in computing.</p>
+        </div>
+                <div class="security-card">
+            <h3>Vernam Cipher</h3>
+
+            <p><strong>Advantages:</strong> Can provide perfect secrecy when used as a proper One-Time Pad.</p>
+
+            <p><strong>Limitations:</strong> Requires a truly random key as long as the message, which must be kept secret and never reused.</p>
+
+            <p><strong>Possible Attacks:</strong> Key reuse or weak key generation can expose the original message.</p>
+
+            <p><strong>Countermeasures:</strong> Generate truly random keys, keep them secret, and never reuse them.</p>
+
+            <p><strong>Applications:</strong> Secure communication in special situations and learning One-Time Pad encryption.</p>
+        </div>
+    </div>
+
+<div class="comparison-section">
+
+    <h2>Cipher Comparison</h2>
+
+    <p>Compare the six encryption techniques and their security levels.</p>
+
+    <div class="table-container">
+
+        <table class="comparison-table">
+
+            <tr>
+                <th>Cipher</th>
+                <th>Technique</th>
+                <th>Security Level</th>
+                <th>Main Weakness</th>
+            </tr>
+
+            <tr>
+                <td>Caesar</td>
+                <td>Substitution</td>
+                <td>Very Low</td>
+                <td>Few possible keys</td>
+            </tr>
+
+            <tr>
+                <td>Playfair</td>
+                <td>Digraph Substitution</td>
+                <td>Low</td>
+                <td>Frequency analysis</td>
+            </tr>
+
+            <tr>
+                <td>Hill</td>
+                <td>Matrix Substitution</td>
+                <td>Low</td>
+                <td>Known-plaintext attacks</td>
+            </tr>
+
+            <tr>
+                <td>Rail Fence</td>
+                <td>Transposition</td>
+                <td>Very Low</td>
+                <td>Pattern analysis</td>
+            </tr>
+
+            <tr>
+                <td>XOR</td>
+                <td>Bitwise Operation</td>
+                <td>Low*</td>
+                <td>Repeating-key patterns</td>
+            </tr>
+
+            <tr>
+                <td>Vernam</td>
+                <td>XOR-based</td>
+                <td>Very High*</td>
+                <td>Key reuse or weak keys</td>
+            </tr>
+
+        </table>
+
+    </div>
+
+    <p class="comparison-note">
+        *Security depends on key quality and correct usage.
+        A proper One-Time Pad provides perfect secrecy.
+        Repeating-key XOR is not secure.
+    </p>
+
+</div>
+</section>
+<!-- Knowledge Quiz Section -->
+
+<section id="quiz" class="quiz-section">
+
+    <h2>⭐ Cipher Challenge ⭐</h2>
+
+   <p class="quiz-intro">
+    Ready for a fun challenge?
+    Answer simple questions, learn about ciphers,
+    and collect stars. Let's play!
+</p>
+<div class="quiz-box">
+      <div id="star-celebration"></div>
+<div class="quiz-status">
+    <p>⭐ Stars: <span id="star-count">0</span></p>
+    <p>Score: <span id="score">0</span>/10</p>
+</div>
+<div class="quiz-progress">
+    <div id="progress-bar"></div>
+</div>
+    <h3 id="question">Let's Start the Quiz!</h3>
+
+    <div id="answer-buttons" class="answer-buttons">
+
+    </div>
+
+    <p id="quiz-feedback"></p>
+
+    <button id="next-btn">Start Quiz</button>
+
+</div>
+</section>
+<section id="about" class="about-section">
+
+    <h2>About CipherLab</h2>
+
+    <p class="about-intro">
+        CipherLab is an interactive Information Security learning
+        platform designed to help students understand encryption
+        and decryption through practical experiments.
+    </p>
+
+    <div class="about-container">
+
+        <div class="about-card">
+            <h3>Project Objectives</h3>
+            <p>
+                To explain different encryption techniques,
+                demonstrate how ciphers work, and help students
+                understand their security strengths and weaknesses.
+            </p>
+        </div>
+
+        <div class="about-card">
+            <h3>Technologies Used</h3>
+            <p>
+                HTML – Website structure<br>
+                CSS – Website design and layout<br>
+                JavaScript – Encryption and decryption logic
+            </p>
+        </div>
+
+        <div class="about-card">
+            <h3>Project Features</h3>
+            <p>
+                Six encryption techniques, interactive encryption
+                and decryption, educational explanations, and
+                security analysis with cipher comparison.
+            </p>
+        </div>
+
+        <div class="about-card">
+            <h3>Developer Information</h3>
+            <p>
+                Developed by: Muhammad Usman<br>
+                Roll No: 25021598-117<br>
+                Program: BS Software Engineering<br>
+                Course: Information Security
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>

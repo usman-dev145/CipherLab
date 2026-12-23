@@ -1,0 +1,608 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #0b1120, #172554, #312e81);
+    color: #f8fafc;
+    min-height: 100vh;
+    line-height: 1.6;
+}
+
+header {
+    background: rgba(15, 23, 42, 0.85);
+    padding: 25px 20px;
+    text-align: center;
+    border-bottom: 1px solid #334155;
+}
+
+header h1 {
+    color: #38bdf8;
+    font-size: 42px;
+    letter-spacing: 2px;
+    margin-bottom: 5px;
+}
+
+header p {
+    color: #cbd5e1;
+    font-size: 16px;
+}
+
+main {
+    max-width: 900px;
+    margin: 70px auto;
+    padding: 50px 25px;
+    text-align: center;
+    background: rgba(30, 41, 59, 0.75);
+    border: 1px solid #475569;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
+}
+
+main h2 {
+    color: #67e8f9;
+    font-size: 34px;
+    margin-bottom: 18px;
+}
+
+main p {
+    color: #cbd5e1;
+    font-size: 17px;
+    margin-bottom: 30px;
+}
+
+button {
+    background: linear-gradient(90deg, #2563eb, #7c3aed);
+    color: white;
+    border: none;
+    padding: 14px 30px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(59, 130, 246, 0.35);
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #94a3b8;
+    font-size: 14px;
+    border-top: 1px solid #334155;
+}
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 32px;
+    }
+
+    main {
+        margin: 35px 15px;
+        padding: 35px 18px;
+    }
+
+    main h2 {
+        font-size: 26px;
+    }
+}
+
+.student-info {
+    font-size: 13px;
+    color: #94a3b8;
+    margin-top: 25px;
+    margin-bottom: 0;
+    letter-spacing: 0.5px;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 22px;
+}
+
+nav a {
+    color: #cbd5e1;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+@media (max-width: 600px) {
+    nav {
+        gap: 15px;
+    }
+
+    nav a {
+        font-size: 13px;
+    }
+}
+
+.cipher-section {
+    max-width: 1100px;
+    margin: 60px auto;
+    padding: 30px 20px;
+    text-align: center;
+}
+
+.cipher-section h2 {
+    color: #67e8f9;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.section-intro {
+    color: #cbd5e1;
+    margin-bottom: 35px;
+}
+
+.cipher-container {
+    column-count: 2;
+    column-gap: 22px;
+}
+
+.cipher-card {
+    break-inside: avoid;
+    margin-bottom: 22px;
+}
+.cipher-card {
+    background: rgba(30, 41, 59, 0.85);
+    border: 1px solid #475569;
+    padding: 30px 20px;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.cipher-card:hover {
+    transform: translateY(-5px);
+    border-color: #38bdf8;
+}
+
+.cipher-card h3 {
+    color: #38bdf8;
+    margin-bottom: 12px;
+}
+
+.cipher-card p {
+    color: #cbd5e1;
+    font-size: 14px;
+}
+
+@media (max-width: 600px) {
+    .cipher-container {
+        column-count: 1;
+    }
+}
+.lab-section {
+    max-width: 900px;
+    margin: 60px auto;
+    padding: 30px 20px;
+    text-align: center;
+}
+
+.lab-section h2 {
+    color: #67e8f9;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.lab-section > p {
+    color: #cbd5e1;
+    margin-bottom: 30px;
+}
+
+.lab-box {
+    background: rgba(30, 41, 59, 0.9);
+    border: 1px solid #475569;
+    border-radius: 15px;
+    padding: 30px;
+    text-align: left;
+}
+
+.lab-box label {
+    display: block;
+    color: #e2e8f0;
+    margin: 18px 0 8px;
+    font-weight: 600;
+}
+
+.lab-box input,
+.lab-box select,
+.lab-box textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #64748b;
+    border-radius: 8px;
+    background: #0f172a;
+    color: white;
+    font-size: 15px;
+}
+
+.lab-box textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.lab-buttons {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin-top: 22px;
+}
+
+.lab-buttons button {
+    width: 100%;
+}
+
+.lab-buttons .clear-btn {
+    grid-column: 1 / 3;
+    width: 50%;
+    justify-self: center;
+}
+
+@media (max-width: 600px) {
+    .lab-box {
+        padding: 18px;
+    }
+
+    .lab-buttons {
+        flex-direction: column;
+    }
+}
+#numeric-key-matrix {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    max-width: 350px;
+    margin: 15px auto;
+}
+
+#numeric-key-matrix input {
+    width: 100%;
+    text-align: center;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 14px;
+    box-sizing: border-box;
+}
+
+#numeric-key-container {
+    margin-top: 20px;
+}
+
+#numeric-key-container label {
+    text-align: center;
+}
+
+#key-type,
+#hill-size {
+    cursor: pointer;
+}
+.clear-btn {
+    background: linear-gradient(135deg, #ff416c, #ff4b2b);
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.clear-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px #ff416c;
+}
+
+.clear-btn.blink {
+    animation: clearBlink 0.4s ease-in-out 3;
+}
+
+@keyframes clearBlink {
+    0%, 100% {
+        background: #ff416c;
+    }
+    50% {
+        background: #ffb347;
+    }
+}
+/* Security Analysis Section */
+
+.security-section {
+    padding: 50px 8%;
+    text-align: center;
+}
+
+.security-section h2 {
+    color: #38bdf8;
+    margin-bottom: 15px;
+}
+
+.security-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+    margin-top: 30px;
+}
+
+.security-card {
+    background: rgba(30, 41, 59, 0.85);
+    border: 1px solid #475569;
+    padding: 30px 20px;
+    border-radius: 15px;
+    text-align: left;
+}
+
+.security-card h3 {
+    color: #38bdf8;
+    margin-bottom: 15px;
+}
+
+.security-card p {
+    color: #cbd5e1;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+@media (max-width: 600px) {
+    .security-container {
+        grid-template-columns: 1fr;
+    }
+}
+/* Cipher Comparison Table */
+
+.comparison-section {
+    margin-top: 50px;
+    text-align: center;
+}
+
+.comparison-section h2 {
+    color: #38bdf8;
+    margin-bottom: 15px;
+}
+
+.table-container {
+    overflow-x: auto;
+    margin-top: 25px;
+}
+
+.comparison-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: rgba(30, 41, 59, 0.85);
+    color: #cbd5e1;
+}
+
+.comparison-table th,
+.comparison-table td {
+    border: 1px solid #475569;
+    padding: 14px 12px;
+    text-align: left;
+}
+
+.comparison-table th {
+    background: #1e3a5f;
+    color: #38bdf8;
+}
+
+.comparison-table tr:hover {
+    background: rgba(56, 189, 248, 0.08);
+}
+
+.comparison-note {
+    margin-top: 15px;
+    font-size: 13px;
+    color: #94a3b8;
+    text-align: left;
+}
+/* About Section */
+
+.about-section {
+    padding: 50px 8%;
+    text-align: center;
+}
+
+.about-section h2 {
+    color: #38bdf8;
+    margin-bottom: 20px;
+}
+
+.about-intro {
+    color: #cbd5e1;
+    max-width: 800px;
+    margin: 0 auto 30px;
+    line-height: 1.7;
+}
+
+.about-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+.about-card {
+    background: rgba(30, 41, 59, 0.85);
+    border: 1px solid #475569;
+    padding: 25px 20px;
+    border-radius: 15px;
+    text-align: left;
+}
+
+.about-card h3 {
+    color: #38bdf8;
+    margin-bottom: 12px;
+}
+
+.about-card p {
+    color: #cbd5e1;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+@media (max-width: 600px) {
+    .about-container {
+        grid-template-columns: 1fr;
+    }
+}
+/* Knowledge Quiz Section */
+
+.quiz-section {
+    padding: 50px 8%;
+    text-align: center;
+}
+
+.quiz-section h2 {
+    color: #38bdf8;
+    margin-bottom: 15px;
+}
+
+.quiz-intro {
+    color: #cbd5e1;
+    margin-bottom: 30px;
+    line-height: 1.7;
+}
+
+.quiz-box {
+    max-width: 650px;
+    margin: auto;
+    padding: 30px;
+    background: linear-gradient(135deg, #312e81, #581c87);
+    border: 2px solid #8b5cf6;
+    border-radius: 20px;
+    box-shadow: 0 0 20px rgba(139, 92, 246, 0.3);
+    position: relative;
+overflow: hidden;
+}
+
+.quiz-box h3 {
+    color: white;
+    margin-bottom: 25px;
+}
+
+.answer-buttons {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.answer-buttons button {
+    padding: 15px;
+    background: #e0e7ff;
+    color: #312e81;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.answer-buttons button:hover {
+    background: #facc15;
+    transform: scale(1.03);
+}
+
+#quiz-feedback {
+    color: white;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+#next-btn {
+    margin-top: 20px;
+    padding: 12px 30px;
+    background: linear-gradient(135deg, #f59e0b, #facc15);
+    color: #312e81;
+    border: none;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#next-btn:hover {
+    transform: scale(1.05);
+}
+
+@media (max-width: 600px) {
+    .answer-buttons {
+        grid-template-columns: 1fr;
+    }
+
+    .quiz-box {
+        padding: 20px;
+    }
+}
+/* Quiz Score and Progress */
+
+.quiz-status {
+    display: flex;
+    justify-content: space-between;
+    color: #facc15;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.quiz-progress {
+    width: 100%;
+    height: 12px;
+    background: #cbd5e1;
+    border-radius: 20px;
+    overflow: hidden;
+    margin-bottom: 25px;
+}
+
+#progress-bar {
+    width: 0%;
+    height: 100%;
+    background: linear-gradient(90deg, #f59e0b, #facc15);
+    border-radius: 20px;
+    transition: width 0.4s;
+}
+/* Star Celebration Animation */
+
+#star-celebration {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: 10;
+}
+
+.celebration-star {
+    position: absolute;
+    font-size: 28px;
+    animation: star-pop 1.5s ease-out forwards;
+}
+
+@keyframes star-pop {
+    0% {
+        transform: scale(0) rotate(0deg);
+        opacity: 1;
+    }
+
+    50% {
+        transform: scale(1.5) rotate(180deg);
+        opacity: 1;
+    }
+
+    100% {
+        transform: translateY(-100px) scale(0.5) rotate(360deg);
+        opacity: 0;
+    }
+}
